@@ -693,6 +693,14 @@ p {
   color: var(--secondary);
 }
 
+.prose .btn-primary {
+  color: var(--primary);
+}
+
+.prose .btn-ghost {
+  color: var(--white);
+}
+
 @media (max-width: 900px) {
   .cta-inner {
     flex-direction: column;
